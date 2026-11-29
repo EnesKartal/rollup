@@ -219,6 +219,7 @@ const outputOptions = {
 	sourcemapFileNames,
 	sourcemapIgnoreList,
 	sourcemapPathTransform,
+	sourcemapScopes,
 	validate,
 
 	// danger zone
