@@ -81,6 +81,7 @@ Details and buffer-format contracts: see `rust/AGENTS.md`
 - Always test edge cases, especially in core logic or build/test infrastructure
 - Test names and descriptions use clear, descriptive language of the expected behavior, e.g. "description: 'does X when Y happens"
 - Category selection, runner contracts and pitfalls: see `test/AGENTS.md`
+- `scripts/test/` (`npm run test:scripts`) is the only suite importing `src/` TypeScript directly; use it for conformance tests of self-contained `src/` modules against fixed external formats that cannot be reached through `dist/` (see `scripts/test/sourcemap-scopes.test.ts`)
 
 ## CI Workflows
 

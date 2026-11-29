@@ -1,5 +1,9 @@
 # src/ - Core Architecture Rules
 
+## Module Resolution
+
+- `src/package.json` only declares `"type": "module"` so that `tsc -p scripts` treats `src` as ESM and `scripts/test/` can import `src` files directly; `src` is not published, do not remove it
+
 ## Layering
 
 - The build is phase-driven (`src/utils/buildPhase.ts`): `Graph.build()` runs LOAD_AND_PARSE → ANALYSE → GENERATE
